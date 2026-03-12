@@ -1,0 +1,4 @@
+auction_state.txt
+__pycache__/
+*.pyc
+key.pem
